@@ -5,5 +5,8 @@ Some Relate Project
 ###Form Serialize
    * https://www.npmjs.com/package/form-serialize
 ### Worker
+   * Work loader
+      * https://npm.im/worker-loader
+      * https://github.com/webpack/worker-loader
    * Work loader Sample
       * https://github.com/twinone/rubik-web/blob/dev/assets/solver_cubejs_worker.js
