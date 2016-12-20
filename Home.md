@@ -6,6 +6,8 @@ Some Relate Project
    * https://www.npmjs.com/package/form-serialize
 
 ### Worker
+   * Simple worker
+      * https://github.com/mdn/simple-web-worker
    * Work loader
       * https://npm.im/worker-loader
       * https://github.com/webpack/worker-loader
