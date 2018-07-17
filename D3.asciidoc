@@ -1,0 +1,12 @@
+== dagre-d3
+   * http://www.samsarin.com/project/dagre-d3/latest/demo/arrows.html
+   * https://github.com/cpettitt/dagre-d3/tree/master/demo
+   * http://jsfiddle.net/bbxvhx17/6/
+
+
+== Canvase
+   * https://github.com/lavrton/react-konva
+
+== Other chart library
+=== Victory
+   * https://github.com/FormidableLabs/victory-core/tree/master/src/victory-primitives
