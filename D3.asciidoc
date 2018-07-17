@@ -1,3 +1,7 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 == dagre-d3
    * http://www.samsarin.com/project/dagre-d3/latest/demo/arrows.html
    * https://github.com/cpettitt/dagre-d3/tree/master/demo
