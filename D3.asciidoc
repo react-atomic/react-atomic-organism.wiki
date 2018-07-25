@@ -17,3 +17,5 @@ toc::[]
 == Other chart library
 === Victory
    * https://github.com/FormidableLabs/victory-core/tree/master/src/victory-primitives
+=== Search
+   * http://blockbuilder.org/search/
