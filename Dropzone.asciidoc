@@ -1,0 +1,13 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+== Package (organism-react-dropzone)
+https://github.com/react-atomic/react-atomic-organism/tree/master/packages/organism-react-dropzone
+
+== Options
+http://www.dropzonejs.com/#configuration
+
+== Event
+* https://www.dropzonejs.com/#event-list
+* https://github.com/react-atomic/react-atomic-organism/blob/master/packages/organism-react-dropzone/ui/organisms/Dropzone.jsx#L43-L71
