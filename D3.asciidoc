@@ -6,6 +6,7 @@ toc::[]
    * http://www.samsarin.com/project/dagre-d3/latest/demo/arrows.html
    * https://github.com/cpettitt/dagre-d3/tree/master/demo
    * http://jsfiddle.net/bbxvhx17/20
+   * http://projectstorm.cloud/react-diagrams/?selectedKind=3rd%20party%20libraries&selectedStory=Auto%20Distribute%20%28Dagre%29&full=0&addons=1&stories=1&panelRight=1&addonPanel=storybook%2Fcode%2Fpanel(react-flow)
 
 == D3 Scroll (Zoom)
    * https://bl.ocks.org/mbostock/34f08d5e11952a80609169b7917d4172
