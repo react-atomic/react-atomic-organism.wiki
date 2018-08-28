@@ -6,7 +6,11 @@ toc::[]
    * http://www.samsarin.com/project/dagre-d3/latest/demo/arrows.html
    * https://github.com/cpettitt/dagre-d3/tree/master/demo
    * http://jsfiddle.net/bbxvhx17/20
+
+=== dagre react
    * link:http://projectstorm.cloud/react-diagrams/?selectedKind=3rd%20party%20libraries&selectedStory=Auto%20Distribute%20%28Dagre%29&full=0&addons=1&stories=1&panelRight=1&addonPanel=storybook%2Fcode%2Fpanel[STORM React Diagrams]
+   * Source
+   ** https://github.com/projectstorm/react-diagrams/blob/master/demos/demo-dagre/dagre-utils.ts
 
 === dagre doc
    * https://github.com/dagrejs/dagre/wiki
