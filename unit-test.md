@@ -1,2 +1,1 @@
-# test multi package
-https://lord.io/blog/2014/travis-multiple-subdirs/
+https://github.com/react-atomic/reshow/wiki/travis
