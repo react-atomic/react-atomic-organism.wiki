@@ -23,6 +23,9 @@ toc::[]
 === D3 zoom transform
    * https://github.com/d3/d3-zoom/blob/master/src/transform.js
 
+=== Pan & Zoom SVG + HTML in sync
+   * https://gist.github.com/danielgavrilov/c3bb2cccce8cf440d2bf54ef48f7cb28
+
 == Canvase
    * https://github.com/lavrton/react-konva
 
