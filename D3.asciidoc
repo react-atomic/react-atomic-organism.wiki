@@ -26,6 +26,9 @@ toc::[]
 === Pan & Zoom SVG + HTML in sync
    * https://gist.github.com/danielgavrilov/c3bb2cccce8cf440d2bf54ef48f7cb28
 
+=== d3-drag doesn't work in Chrome's mobile test mode
+   * https://github.com/d3/d3-drag/issues/41
+
 == Canvase
    * https://github.com/lavrton/react-konva
 
