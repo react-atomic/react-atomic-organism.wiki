@@ -1,1 +1,1 @@
-https://github.com/react-atomic/reshow/wiki/travis
+https://github.com/react-atomic/reshow/wiki/Test
