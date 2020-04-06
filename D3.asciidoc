@@ -15,6 +15,9 @@ toc::[]
 === dagre doc
    * https://github.com/dagrejs/dagre/wiki
 
+=== dagre by group
+   * https://dagrejs.github.io/project/dagre-d3/latest/demo/clusters.html
+
 == D3 Scroll (Zoom)
    * https://bl.ocks.org/mbostock/34f08d5e11952a80609169b7917d4172
    * http://www.oxxostudio.tw/articles/201509/svg-d3-17-zoom-behavior.html
